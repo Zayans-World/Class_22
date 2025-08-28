@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Argument Object</title>
+</head>
+<body>
+    <p>Finding yhe largest number with the help of Argument Objects</p>
+    <p id="result">      </p>
+    <script>
+
+        function findMax() {
+
+            var max = 0;
+            for(i = 0; i < arguments.length; i++) {
+                if (arguments[i] > max) {
+                    max = arguments[i];
+                }
+            }
+            return max
+
+        }
+        document.getElementById("result").innerHTML = findMax(98,4,5 ,33,1000020);
+    </script>
+</body>
+</html>
